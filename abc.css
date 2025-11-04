@@ -1,3 +1,11 @@
 h1{
     color: gray;
 }
+
+p{
+    color: #3c3c3c;
+}
+
+.tt1{
+    border-bottom: black solid 2px;
+}
